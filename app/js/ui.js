@@ -78,10 +78,20 @@
 
   // 键帽上过长的名称用短写法，避免被截断成半截单词
   var SHORT_LABEL = {
-    Backspace: 'Back', PrtSc: 'PrtSc', ScrLk: 'ScrLk', Insert: 'Ins', Delete: 'Del',
+    PrtSc: 'PrtSc', ScrLk: 'ScrLk', Insert: 'Ins', Delete: 'Del',
     NumLk: 'Num', Power: 'Pwr', Space: 'Space', 'L-Shift': 'Shift', 'R-Shift': 'Shift',
     'L-Ctrl': 'Ctrl', 'R-Ctrl': 'Ctrl', 'L-Alt': 'Alt', 'R-Alt': 'Alt',
     'L-Gui': 'Win', 'R-Gui': 'Win', 'KP-Ent': 'Ent', Execute: 'Exec', Select: 'Sel'
+  };
+
+  // 实机键帽印字（与 AK980 MAX V2 白色键帽一致，仅影响示意图）
+  var KEYCAP = {
+    0x46: 'PS', 0x47: 'SL', 0x48: 'PB',
+    0x4b: 'PG\u25B2', 0x4e: 'PG\u25BC',
+    0x53: 'Num', 0x54: '/', 0x55: '*', 0x56: '-', 0x57: '+', 0x58: 'Enter',
+    0x59: '1', 0x5a: '2', 0x5b: '3', 0x5c: '4', 0x5d: '5',
+    0x5e: '6', 0x5f: '7', 0x60: '8', 0x61: '9', 0x62: '0', 0x63: '.',
+    0x52: '\u2191', 0x50: '\u2190', 0x51: '\u2193', 0x4f: '\u2192'
   };
 
   /** 生成用于占位的示意布局（未连接时使用） */
@@ -194,16 +204,23 @@
         var col = (k.styleCol != null ? k.styleCol : k.col);
         var next = keys[i + 1];
         var nextCol = next ? (next.styleCol != null ? next.styleCol : next.col) : col + 1;
-        var w = Math.max(0.9, nextCol - col) * U - GAP;
+        var wUnits = Math.max(0.9, nextCol - col);
+        // 普通键（ratio 1）宽度固定 1U：右侧功能区与 ↑ 后面紧接小键盘，
+        // 直接用列差会把它们拉宽成 1.5U / 3U，与实机不符
+        if (k.ratio === 1 && wUnits > 1.2) wUnits = 1;
+        var w = wUnits * U - GAP;
         var x = PAD + col * U;
         var y = PAD + ri * rowH;
 
         var isKnob = k.type === 'knob';
-        var rx = isKnob ? Math.min(w, KEYH) / 2 : 1.3;
+        // ratio 10 表示双高键（小键盘 + 与 Enter 在实机上跨越两行）
+        var tall = k.ratio === 10;
+        var hKey = tall ? (KEYH * 2 + GAP) : KEYH;
+        var rx = isKnob ? Math.min(w, hKey) / 2 : 1.3;
 
         // 键帽
         var rect = svgEl('rect', {
-          x: x, y: y, width: w, height: KEYH, rx: rx,
+          x: x, y: y, width: w, height: hKey, rx: rx,
           fill: k.type === 'screen' ? th.screen : (isKnob ? th.knob : 'url(#' + uid + '-cap)'),
           stroke: th.capStroke,
           'stroke-width': '0.14',
@@ -227,6 +244,8 @@
           var label = '';
           if (k.code === 0) {
             label = '';   // 未分配键位不显示文字，点击后仍可在编辑器里看到「空键」
+          } else if (KEYCAP[k.code]) {
+            label = KEYCAP[k.code];
           } else if (info) {
             label = info.label || info.name;
           } else if (o.interactive) {
@@ -235,15 +254,19 @@
           if (label && w > 6.5) {
             var t = svgEl('text', {
               x: x + w / 2,
-              y: y + KEYH / 2 + 0.1,
+              y: y + hKey / 2 + 0.1,
               class: 'kb__legend'
             });
-            // Fn 层切换键在键帽上只写 fn，完整名称放到悬浮提示里
+            // Fn 层切换键在键帽上只写 FN，完整名称放到悬浮提示里
             var isFnKey = k.code >= 0xF100 && k.code <= 0xF103;
             var short = isFnKey ? 'FN' : (SHORT_LABEL[label] || label);
-            var maxLen = w >= 22 ? 9 : w >= 14 ? 7 : w >= 9.5 ? 5 : 3;
+            var narrow = w < 9.5;
+            // 窄键（1U）允许 4 个字；双高键（Enter）可放宽到 5 个字
+            var maxLen = w >= 22 ? 9 : w >= 14 ? 7 : narrow ? (tall ? 5 : 4) : 5;
             t.textContent = short.length > maxLen ? short.slice(0, maxLen) : short;
-            if (w < 9) t.setAttribute('font-size', '2.3');
+            if (narrow) {
+              t.setAttribute('font-size', short.length > 3 ? (tall ? '1.75' : '1.95') : '2.3');
+            }
             t.style.fill = th.legend;
             legendGroup.appendChild(t);
           }
@@ -260,6 +283,62 @@
         idx++;
       });
     });
+
+    // 音量旋钮：实机上位于 PG▼ 正下方（该位置无键位），按此规则自动识别
+    var knobPos = null;
+    rows.forEach(function (r, ri) {
+      r.keys.forEach(function (k) {
+        if (k.type === 'empty' || k.code !== 0x4e) return;   // PageDown
+        var col = (k.styleCol != null ? k.styleCol : k.col);
+        var below = rows[ri + 1];
+        if (!below) return;
+        var occupied = below.keys.some(function (x) {
+          if (x.type === 'empty') return false;
+          var c2 = (x.styleCol != null ? x.styleCol : x.col);
+          return Math.abs(c2 - col) < 0.5;
+        });
+        if (!occupied) knobPos = { row: ri + 1, col: col };
+      });
+    });
+
+    if (knobPos) {
+      var kx = PAD + knobPos.col * U + (U - GAP) / 2;
+      var ky = PAD + knobPos.row * rowH + KEYH / 2;
+      var kr = KEYH * 0.46;
+      var knobG = svgEl('g', { class: 'kb__knob' });
+
+      // 外圈（LED 环）
+      knobG.appendChild(svgEl('circle', {
+        cx: kx, cy: ky, r: kr * 1.16,
+        fill: 'none', stroke: isLight ? '#c9d3e0' : '#3a424d', 'stroke-width': '0.5'
+      }));
+      // 旋钮体
+      knobG.appendChild(svgEl('circle', {
+        cx: kx, cy: ky, r: kr,
+        fill: isLight ? '#ffffff' : th.knob, stroke: th.capStroke, 'stroke-width': '0.2'
+      }));
+      // 旋钮内凹
+      knobG.appendChild(svgEl('circle', {
+        cx: kx, cy: ky, r: kr * 0.52,
+        fill: 'none', stroke: th.capStroke, 'stroke-width': '0.22', opacity: '0.85'
+      }));
+      // 指示箭头
+      knobG.appendChild(svgEl('path', {
+        d: 'M' + (kx + kr * 0.08) + ' ' + (ky - kr * 0.3) +
+          ' L' + (kx + kr * 0.3) + ' ' + (ky - kr * 0.02) +
+          ' L' + (kx + kr * 0.08) + ' ' + (ky + kr * 0.26),
+        fill: 'none',
+        stroke: isLight ? '#8b96a6' : '#aab4c2',
+        'stroke-width': '0.3',
+        'stroke-linejoin': 'round',
+        'stroke-linecap': 'round'
+      }));
+
+      var kt = svgEl('title');
+      kt.textContent = '音量旋钮（顺时针增大）';
+      knobG.appendChild(kt);
+      keyGroup.appendChild(knobG);
+    }
 
     svg.appendChild(keyGroup);
     svg.appendChild(legendGroup);
