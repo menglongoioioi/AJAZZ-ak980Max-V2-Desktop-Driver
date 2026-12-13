@@ -246,6 +246,12 @@ rcedit-x64.exe "黑爵AK980MAX驱动.exe" --set-icon build\app.ico \
 
 ## 10. 发布到 GitHub
 
+仓库地址：<https://github.com/menglongoioioi/AJAZZ-ak980Max-V2-Desktop-Driver>
+
+```bash
+git clone https://github.com/menglongoioioi/AJAZZ-ak980Max-V2-Desktop-Driver.git
+```
+
 **不要把 `dist/` 提交进仓库**：主程序 `黑爵AK980MAX驱动.exe` 约 188 MB，超过 GitHub
 单文件 100 MB 的硬限制，push 会被直接拒绝。正确做法是仓库只放源码（约 1 MB），
 把打包好的 zip 作为 **Release 附件**（上限 2 GB，不占仓库体积）发布。

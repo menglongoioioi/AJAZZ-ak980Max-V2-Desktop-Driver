@@ -17,3 +17,6 @@ userdata/
 *.log
 Thumbs.db
 .DS_Store
+
+# 本地 npm 配置（含本机缓存路径）
+.npmrc
