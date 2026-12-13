@@ -284,62 +284,6 @@
       });
     });
 
-    // 音量旋钮：实机上位于 PG▼ 正下方（该位置无键位），按此规则自动识别
-    var knobPos = null;
-    rows.forEach(function (r, ri) {
-      r.keys.forEach(function (k) {
-        if (k.type === 'empty' || k.code !== 0x4e) return;   // PageDown
-        var col = (k.styleCol != null ? k.styleCol : k.col);
-        var below = rows[ri + 1];
-        if (!below) return;
-        var occupied = below.keys.some(function (x) {
-          if (x.type === 'empty') return false;
-          var c2 = (x.styleCol != null ? x.styleCol : x.col);
-          return Math.abs(c2 - col) < 0.5;
-        });
-        if (!occupied) knobPos = { row: ri + 1, col: col };
-      });
-    });
-
-    if (knobPos) {
-      var kx = PAD + knobPos.col * U + (U - GAP) / 2;
-      var ky = PAD + knobPos.row * rowH + KEYH / 2;
-      var kr = KEYH * 0.46;
-      var knobG = svgEl('g', { class: 'kb__knob' });
-
-      // 外圈（LED 环）
-      knobG.appendChild(svgEl('circle', {
-        cx: kx, cy: ky, r: kr * 1.16,
-        fill: 'none', stroke: isLight ? '#c9d3e0' : '#3a424d', 'stroke-width': '0.5'
-      }));
-      // 旋钮体
-      knobG.appendChild(svgEl('circle', {
-        cx: kx, cy: ky, r: kr,
-        fill: isLight ? '#ffffff' : th.knob, stroke: th.capStroke, 'stroke-width': '0.2'
-      }));
-      // 旋钮内凹
-      knobG.appendChild(svgEl('circle', {
-        cx: kx, cy: ky, r: kr * 0.52,
-        fill: 'none', stroke: th.capStroke, 'stroke-width': '0.22', opacity: '0.85'
-      }));
-      // 指示箭头
-      knobG.appendChild(svgEl('path', {
-        d: 'M' + (kx + kr * 0.08) + ' ' + (ky - kr * 0.3) +
-          ' L' + (kx + kr * 0.3) + ' ' + (ky - kr * 0.02) +
-          ' L' + (kx + kr * 0.08) + ' ' + (ky + kr * 0.26),
-        fill: 'none',
-        stroke: isLight ? '#8b96a6' : '#aab4c2',
-        'stroke-width': '0.3',
-        'stroke-linejoin': 'round',
-        'stroke-linecap': 'round'
-      }));
-
-      var kt = svgEl('title');
-      kt.textContent = '音量旋钮（顺时针增大）';
-      knobG.appendChild(kt);
-      keyGroup.appendChild(knobG);
-    }
-
     svg.appendChild(keyGroup);
     svg.appendChild(legendGroup);
     return svg;
