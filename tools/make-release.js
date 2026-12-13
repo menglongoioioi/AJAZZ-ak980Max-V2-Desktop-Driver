@@ -24,7 +24,10 @@ if (!fs.existsSync(zipPath)) {
 
 // 从 package.json 的 repository 字段取 owner/repo
 const pkg = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'package.json'), 'utf8'));
-const m = String(pkg.repository || '').match(/github\.com[/:]([^/]+)\/(.+?)(?:\.git)?$/);
+const repoUrl = typeof pkg.repository === 'string'
+  ? pkg.repository
+  : (pkg.repository && pkg.repository.url) || '';
+const m = repoUrl.match(/github\.com[/:]([^/]+)\/(.+?)(?:\.git)?$/);
 if (!m) {
   console.error('package.json 缺少 repository 字段（owner/repo）');
   process.exit(1);
