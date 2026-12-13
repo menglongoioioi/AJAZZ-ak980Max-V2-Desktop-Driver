@@ -1,0 +1,2214 @@
+[
+ {
+  "code": 0,
+  "name": " ",
+  "cat": "special",
+  "label": "空键",
+  "hex": "0x0000"
+ },
+ {
+  "code": 1,
+  "name": "△",
+  "cat": "special",
+  "label": "穿透键",
+  "hex": "0x0001"
+ },
+ {
+  "code": 3,
+  "name": "Direction RIGHT",
+  "cat": "game",
+  "label": "Direction RIGHT",
+  "hex": "0x5208"
+ },
+ {
+  "code": 4,
+  "name": "A",
+  "cat": "basic",
+  "label": "A",
+  "hex": "0x0004"
+ },
+ {
+  "code": 5,
+  "name": "B",
+  "cat": "basic",
+  "label": "B",
+  "hex": "0x0005"
+ },
+ {
+  "code": 6,
+  "name": "C",
+  "cat": "basic",
+  "label": "C",
+  "hex": "0x0006"
+ },
+ {
+  "code": 7,
+  "name": "D",
+  "cat": "basic",
+  "label": "D",
+  "hex": "0x0007"
+ },
+ {
+  "code": 8,
+  "name": "E",
+  "cat": "basic",
+  "label": "E",
+  "hex": "0x0008"
+ },
+ {
+  "code": 9,
+  "name": "F",
+  "cat": "basic",
+  "label": "F",
+  "hex": "0x0009"
+ },
+ {
+  "code": 10,
+  "name": "G",
+  "cat": "basic",
+  "label": "G",
+  "hex": "0x000A"
+ },
+ {
+  "code": 11,
+  "name": "H",
+  "cat": "basic",
+  "label": "H",
+  "hex": "0x000B"
+ },
+ {
+  "code": 12,
+  "name": "I",
+  "cat": "basic",
+  "label": "I",
+  "hex": "0x000C"
+ },
+ {
+  "code": 13,
+  "name": "J",
+  "cat": "basic",
+  "label": "J",
+  "hex": "0x000D"
+ },
+ {
+  "code": 14,
+  "name": "K",
+  "cat": "basic",
+  "label": "K",
+  "hex": "0x000E"
+ },
+ {
+  "code": 15,
+  "name": "L",
+  "cat": "basic",
+  "label": "L",
+  "hex": "0x000F"
+ },
+ {
+  "code": 16,
+  "name": "M",
+  "cat": "basic",
+  "label": "M",
+  "hex": "0x0010"
+ },
+ {
+  "code": 17,
+  "name": "N",
+  "cat": "basic",
+  "label": "N",
+  "hex": "0x0011"
+ },
+ {
+  "code": 18,
+  "name": "O",
+  "cat": "basic",
+  "label": "O",
+  "hex": "0x0012"
+ },
+ {
+  "code": 19,
+  "name": "P",
+  "cat": "basic",
+  "label": "P",
+  "hex": "0x0013"
+ },
+ {
+  "code": 20,
+  "name": "Q",
+  "cat": "basic",
+  "label": "Q",
+  "hex": "0x0014"
+ },
+ {
+  "code": 21,
+  "name": "R",
+  "cat": "basic",
+  "label": "R",
+  "hex": "0x0015"
+ },
+ {
+  "code": 22,
+  "name": "S",
+  "cat": "basic",
+  "label": "S",
+  "hex": "0x0016"
+ },
+ {
+  "code": 23,
+  "name": "T",
+  "cat": "basic",
+  "label": "T",
+  "hex": "0x0017"
+ },
+ {
+  "code": 24,
+  "name": "U",
+  "cat": "basic",
+  "label": "U",
+  "hex": "0x0018"
+ },
+ {
+  "code": 25,
+  "name": "V",
+  "cat": "basic",
+  "label": "V",
+  "hex": "0x0019"
+ },
+ {
+  "code": 26,
+  "name": "W",
+  "cat": "basic",
+  "label": "W",
+  "hex": "0x001A"
+ },
+ {
+  "code": 27,
+  "name": "X",
+  "cat": "basic",
+  "label": "X",
+  "hex": "0x001B"
+ },
+ {
+  "code": 28,
+  "name": "Y",
+  "cat": "basic",
+  "label": "Y",
+  "hex": "0x001C"
+ },
+ {
+  "code": 29,
+  "name": "Z",
+  "cat": "basic",
+  "label": "Z",
+  "hex": "0x001D"
+ },
+ {
+  "code": 30,
+  "name": "1 !",
+  "cat": "basic",
+  "label": "1 !",
+  "hex": "0x001E"
+ },
+ {
+  "code": 31,
+  "name": "2 @",
+  "cat": "basic",
+  "label": "2 @",
+  "hex": "0x001F"
+ },
+ {
+  "code": 32,
+  "name": "3 #",
+  "cat": "basic",
+  "label": "3 #",
+  "hex": "0x0020"
+ },
+ {
+  "code": 33,
+  "name": "4 $",
+  "cat": "basic",
+  "label": "4 $",
+  "hex": "0x0021"
+ },
+ {
+  "code": 34,
+  "name": "5 %",
+  "cat": "basic",
+  "label": "5 %",
+  "hex": "0x0022"
+ },
+ {
+  "code": 35,
+  "name": "6 ^",
+  "cat": "basic",
+  "label": "6 ^",
+  "hex": "0x0023"
+ },
+ {
+  "code": 36,
+  "name": "7 &",
+  "cat": "basic",
+  "label": "7 &",
+  "hex": "0x0024"
+ },
+ {
+  "code": 37,
+  "name": "8 *",
+  "cat": "basic",
+  "label": "8 *",
+  "hex": "0x0025"
+ },
+ {
+  "code": 38,
+  "name": "9 (",
+  "cat": "basic",
+  "label": "9 (",
+  "hex": "0x0026"
+ },
+ {
+  "code": 39,
+  "name": "0 )",
+  "cat": "basic",
+  "label": "0 )",
+  "hex": "0x0027"
+ },
+ {
+  "code": 40,
+  "name": "Enter",
+  "cat": "basic",
+  "label": "Enter",
+  "hex": "0x0028"
+ },
+ {
+  "code": 41,
+  "name": "Esc",
+  "cat": "basic",
+  "label": "Esc",
+  "hex": "0x0029"
+ },
+ {
+  "code": 42,
+  "name": "Backspace",
+  "cat": "basic",
+  "label": "Backspace",
+  "hex": "0x002A"
+ },
+ {
+  "code": 43,
+  "name": "Tab",
+  "cat": "basic",
+  "label": "Tab",
+  "hex": "0x002B"
+ },
+ {
+  "code": 44,
+  "name": "Space",
+  "cat": "basic",
+  "label": "Space",
+  "hex": "0x002C"
+ },
+ {
+  "code": 45,
+  "name": "- _",
+  "cat": "basic",
+  "label": "- _",
+  "hex": "0x002D"
+ },
+ {
+  "code": 46,
+  "name": "= +",
+  "cat": "basic",
+  "label": "= +",
+  "hex": "0x002E"
+ },
+ {
+  "code": 47,
+  "name": "[ {",
+  "cat": "basic",
+  "label": "[ {",
+  "hex": "0x002F"
+ },
+ {
+  "code": 48,
+  "name": "] }",
+  "cat": "basic",
+  "label": "] }",
+  "hex": "0x0030"
+ },
+ {
+  "code": 49,
+  "name": "\\\\ |",
+  "cat": "basic",
+  "label": "\\\\ |",
+  "hex": "0x0031"
+ },
+ {
+  "code": 50,
+  "name": "# ~",
+  "cat": "basic",
+  "label": "# ~",
+  "hex": "0x0032"
+ },
+ {
+  "code": 51,
+  "name": "; :",
+  "cat": "basic",
+  "label": "; :",
+  "hex": "0x0033"
+ },
+ {
+  "code": 52,
+  "name": "' \"",
+  "cat": "basic",
+  "label": "' \"",
+  "hex": "0x0034"
+ },
+ {
+  "code": 53,
+  "name": "`~",
+  "cat": "basic",
+  "label": "`~",
+  "hex": "0x0035"
+ },
+ {
+  "code": 54,
+  "name": ", <",
+  "cat": "basic",
+  "label": ", <",
+  "hex": "0x0036"
+ },
+ {
+  "code": 55,
+  "name": ". >",
+  "cat": "basic",
+  "label": ". >",
+  "hex": "0x0037"
+ },
+ {
+  "code": 56,
+  "name": "/ ?",
+  "cat": "basic",
+  "label": "/ ?",
+  "hex": "0x0038"
+ },
+ {
+  "code": 57,
+  "name": "Caps",
+  "cat": "basic",
+  "label": "Caps",
+  "hex": "0x0039"
+ },
+ {
+  "code": 58,
+  "name": "F1",
+  "cat": "basic",
+  "label": "F1",
+  "hex": "0x003A"
+ },
+ {
+  "code": 59,
+  "name": "F2",
+  "cat": "basic",
+  "label": "F2",
+  "hex": "0x003B"
+ },
+ {
+  "code": 60,
+  "name": "F3",
+  "cat": "basic",
+  "label": "F3",
+  "hex": "0x003C"
+ },
+ {
+  "code": 61,
+  "name": "F4",
+  "cat": "basic",
+  "label": "F4",
+  "hex": "0x003D"
+ },
+ {
+  "code": 62,
+  "name": "F5",
+  "cat": "basic",
+  "label": "F5",
+  "hex": "0x003E"
+ },
+ {
+  "code": 63,
+  "name": "F6",
+  "cat": "basic",
+  "label": "F6",
+  "hex": "0x003F"
+ },
+ {
+  "code": 64,
+  "name": "F7",
+  "cat": "basic",
+  "label": "F7",
+  "hex": "0x0040"
+ },
+ {
+  "code": 65,
+  "name": "F8",
+  "cat": "basic",
+  "label": "F8",
+  "hex": "0x0041"
+ },
+ {
+  "code": 66,
+  "name": "F9",
+  "cat": "basic",
+  "label": "F9",
+  "hex": "0x0042"
+ },
+ {
+  "code": 67,
+  "name": "F10",
+  "cat": "basic",
+  "label": "F10",
+  "hex": "0x0043"
+ },
+ {
+  "code": 68,
+  "name": "F11",
+  "cat": "basic",
+  "label": "F11",
+  "hex": "0x0044"
+ },
+ {
+  "code": 69,
+  "name": "F12",
+  "cat": "basic",
+  "label": "F12",
+  "hex": "0x0045"
+ },
+ {
+  "code": 70,
+  "name": "PrtScr",
+  "cat": "basic",
+  "label": "PrtScr",
+  "hex": "0x0046"
+ },
+ {
+  "code": 71,
+  "name": "Scroll",
+  "cat": "basic",
+  "label": "Scroll",
+  "hex": "0x0047"
+ },
+ {
+  "code": 72,
+  "name": "Pause",
+  "cat": "basic",
+  "label": "Pause",
+  "hex": "0x0048"
+ },
+ {
+  "code": 73,
+  "name": "Insert",
+  "cat": "basic",
+  "label": "Insert",
+  "hex": "0x0049"
+ },
+ {
+  "code": 74,
+  "name": "Home",
+  "cat": "basic",
+  "label": "Home",
+  "hex": "0x004A"
+ },
+ {
+  "code": 75,
+  "name": "PgUp",
+  "cat": "basic",
+  "label": "PgUp",
+  "hex": "0x004B"
+ },
+ {
+  "code": 76,
+  "name": "Delete",
+  "cat": "basic",
+  "label": "Delete",
+  "hex": "0x004C"
+ },
+ {
+  "code": 77,
+  "name": "End",
+  "cat": "basic",
+  "label": "End",
+  "hex": "0x004D"
+ },
+ {
+  "code": 78,
+  "name": "PgDn",
+  "cat": "basic",
+  "label": "PgDn",
+  "hex": "0x004E"
+ },
+ {
+  "code": 79,
+  "name": "→",
+  "cat": "basic",
+  "label": "→",
+  "hex": "0x004F"
+ },
+ {
+  "code": 80,
+  "name": "←",
+  "cat": "basic",
+  "label": "←",
+  "hex": "0x0050"
+ },
+ {
+  "code": 81,
+  "name": "↓",
+  "cat": "basic",
+  "label": "↓",
+  "hex": "0x0051"
+ },
+ {
+  "code": 82,
+  "name": "↑",
+  "cat": "basic",
+  "label": "↑",
+  "hex": "0x0052"
+ },
+ {
+  "code": 83,
+  "name": "Num Lock",
+  "cat": "basic",
+  "label": "Num Lock",
+  "hex": "0x0053"
+ },
+ {
+  "code": 84,
+  "name": "/',",
+  "cat": "basic",
+  "label": "/',",
+  "hex": "0x0054"
+ },
+ {
+  "code": 85,
+  "name": "*',",
+  "cat": "basic",
+  "label": "*',",
+  "hex": "0x0055"
+ },
+ {
+  "code": 86,
+  "name": "-',",
+  "cat": "basic",
+  "label": "-',",
+  "hex": "0x0056"
+ },
+ {
+  "code": 87,
+  "name": "+',",
+  "cat": "basic",
+  "label": "+',",
+  "hex": "0x0057"
+ },
+ {
+  "code": 88,
+  "name": "PEnter",
+  "cat": "basic",
+  "label": "PEnter",
+  "hex": "0x0058"
+ },
+ {
+  "code": 89,
+  "name": "P1",
+  "cat": "basic",
+  "label": "P1",
+  "hex": "0x0059"
+ },
+ {
+  "code": 90,
+  "name": "P2",
+  "cat": "basic",
+  "label": "P2",
+  "hex": "0x005A"
+ },
+ {
+  "code": 91,
+  "name": "P3",
+  "cat": "basic",
+  "label": "P3",
+  "hex": "0x005B"
+ },
+ {
+  "code": 92,
+  "name": "P4",
+  "cat": "basic",
+  "label": "P4",
+  "hex": "0x005C"
+ },
+ {
+  "code": 93,
+  "name": "P5",
+  "cat": "basic",
+  "label": "P5",
+  "hex": "0x005D"
+ },
+ {
+  "code": 94,
+  "name": "P6",
+  "cat": "basic",
+  "label": "P6",
+  "hex": "0x005E"
+ },
+ {
+  "code": 95,
+  "name": "P7",
+  "cat": "basic",
+  "label": "P7",
+  "hex": "0x005F"
+ },
+ {
+  "code": 96,
+  "name": "P8",
+  "cat": "basic",
+  "label": "P8",
+  "hex": "0x0060"
+ },
+ {
+  "code": 97,
+  "name": "P9",
+  "cat": "basic",
+  "label": "P9",
+  "hex": "0x0061"
+ },
+ {
+  "code": 98,
+  "name": "P0",
+  "cat": "basic",
+  "label": "P0",
+  "hex": "0x0062"
+ },
+ {
+  "code": 99,
+  "name": ". Del",
+  "cat": "basic",
+  "label": ". Del",
+  "hex": "0x0063"
+ },
+ {
+  "code": 100,
+  "name": "Nubs",
+  "cat": "basic",
+  "label": "Nubs",
+  "hex": "0x0064"
+ },
+ {
+  "code": 101,
+  "name": "App",
+  "cat": "basic",
+  "label": "App",
+  "hex": "0x0065"
+ },
+ {
+  "code": 102,
+  "name": "Power",
+  "cat": "basic",
+  "label": "Power",
+  "hex": "0x0066"
+ },
+ {
+  "code": 103,
+  "name": "Peql",
+  "cat": "basic",
+  "label": "Peql",
+  "hex": "0x0067"
+ },
+ {
+  "code": 104,
+  "name": "F13",
+  "cat": "basic",
+  "label": "F13",
+  "hex": "0x0068"
+ },
+ {
+  "code": 105,
+  "name": "F14",
+  "cat": "basic",
+  "label": "F14",
+  "hex": "0x0069"
+ },
+ {
+  "code": 106,
+  "name": "F15",
+  "cat": "basic",
+  "label": "F15",
+  "hex": "0x006A"
+ },
+ {
+  "code": 107,
+  "name": "F16",
+  "cat": "basic",
+  "label": "F16",
+  "hex": "0x006B"
+ },
+ {
+  "code": 108,
+  "name": "F17",
+  "cat": "basic",
+  "label": "F17",
+  "hex": "0x006C"
+ },
+ {
+  "code": 109,
+  "name": "F18",
+  "cat": "basic",
+  "label": "F18",
+  "hex": "0x006D"
+ },
+ {
+  "code": 110,
+  "name": "F19",
+  "cat": "basic",
+  "label": "F19",
+  "hex": "0x006E"
+ },
+ {
+  "code": 111,
+  "name": "F20",
+  "cat": "basic",
+  "label": "F20",
+  "hex": "0x006F"
+ },
+ {
+  "code": 112,
+  "name": "F21",
+  "cat": "basic",
+  "label": "F21",
+  "hex": "0x0070"
+ },
+ {
+  "code": 113,
+  "name": "F22",
+  "cat": "basic",
+  "label": "F22",
+  "hex": "0x0071"
+ },
+ {
+  "code": 114,
+  "name": "F23",
+  "cat": "basic",
+  "label": "F23",
+  "hex": "0x0072"
+ },
+ {
+  "code": 115,
+  "name": "F24",
+  "cat": "basic",
+  "label": "F24",
+  "hex": "0x0073"
+ },
+ {
+  "code": 116,
+  "name": "Execute",
+  "cat": "basic",
+  "label": "Execute",
+  "hex": "0x0074"
+ },
+ {
+  "code": 117,
+  "name": "Help",
+  "cat": "basic",
+  "label": "Help",
+  "hex": "0x0075"
+ },
+ {
+  "code": 118,
+  "name": "Menu",
+  "cat": "basic",
+  "label": "Menu",
+  "hex": "0x0076"
+ },
+ {
+  "code": 119,
+  "name": "Select",
+  "cat": "basic",
+  "label": "Select",
+  "hex": "0x0077"
+ },
+ {
+  "code": 120,
+  "name": "Stop",
+  "cat": "basic",
+  "label": "Stop",
+  "hex": "0x0078"
+ },
+ {
+  "code": 121,
+  "name": "Again",
+  "cat": "basic",
+  "label": "Again",
+  "hex": "0x0079"
+ },
+ {
+  "code": 122,
+  "name": "Undo",
+  "cat": "basic",
+  "label": "Undo",
+  "hex": "0x007A"
+ },
+ {
+  "code": 123,
+  "name": "Cut",
+  "cat": "basic",
+  "label": "Cut",
+  "hex": "0x007B"
+ },
+ {
+  "code": 124,
+  "name": "Copy",
+  "cat": "basic",
+  "label": "Copy",
+  "hex": "0x007C"
+ },
+ {
+  "code": 125,
+  "name": "Paste",
+  "cat": "basic",
+  "label": "Paste",
+  "hex": "0x007D"
+ },
+ {
+  "code": 126,
+  "name": "Find",
+  "cat": "basic",
+  "label": "Find",
+  "hex": "0x007E"
+ },
+ {
+  "code": 127,
+  "name": "Mute",
+  "cat": "basic",
+  "label": "Mute",
+  "hex": "0x007F"
+ },
+ {
+  "code": 128,
+  "name": "Vol+",
+  "cat": "basic",
+  "label": "Vol+",
+  "hex": "0x0080"
+ },
+ {
+  "code": 129,
+  "name": "Vol-",
+  "cat": "basic",
+  "label": "Vol-",
+  "hex": "0x0081"
+ },
+ {
+  "code": 133,
+  "name": "KP,",
+  "cat": "basic",
+  "label": "KP,",
+  "hex": "0x0085"
+ },
+ {
+  "code": 135,
+  "name": "\\\\ ろ",
+  "cat": "basic",
+  "label": "\\\\ ろ",
+  "hex": "0x0087"
+ },
+ {
+  "code": 136,
+  "name": "Intl2",
+  "cat": "basic",
+  "label": "Intl2",
+  "hex": "0x0088"
+ },
+ {
+  "code": 137,
+  "name": "Intl3",
+  "cat": "basic",
+  "label": "Intl3",
+  "hex": "0x0089"
+ },
+ {
+  "code": 138,
+  "name": "変換",
+  "cat": "basic",
+  "label": "変換",
+  "hex": "0x008A"
+ },
+ {
+  "code": 139,
+  "name": "無変換",
+  "cat": "basic",
+  "label": "無変換",
+  "hex": "0x008B"
+ },
+ {
+  "code": 140,
+  "name": "Intl6",
+  "cat": "basic",
+  "label": "Intl6",
+  "hex": "0x008C"
+ },
+ {
+  "code": 141,
+  "name": "Intl7",
+  "cat": "basic",
+  "label": "Intl7",
+  "hex": "0x008D"
+ },
+ {
+  "code": 142,
+  "name": "Intl8",
+  "cat": "basic",
+  "label": "Intl8",
+  "hex": "0x008E"
+ },
+ {
+  "code": 143,
+  "name": "Intl9",
+  "cat": "basic",
+  "label": "Intl9",
+  "hex": "0x008F"
+ },
+ {
+  "code": 144,
+  "name": "Lang1",
+  "cat": "basic",
+  "label": "Lang1",
+  "hex": "0x0090"
+ },
+ {
+  "code": 145,
+  "name": "Lang2",
+  "cat": "basic",
+  "label": "Lang2",
+  "hex": "0x0091"
+ },
+ {
+  "code": 146,
+  "name": "Lang3",
+  "cat": "basic",
+  "label": "Lang3",
+  "hex": "0x0092"
+ },
+ {
+  "code": 147,
+  "name": "Lang4",
+  "cat": "basic",
+  "label": "Lang4",
+  "hex": "0x0093"
+ },
+ {
+  "code": 148,
+  "name": "Lang5",
+  "cat": "basic",
+  "label": "Lang5",
+  "hex": "0x0094"
+ },
+ {
+  "code": 149,
+  "name": "Lang6",
+  "cat": "basic",
+  "label": "Lang6",
+  "hex": "0x0095"
+ },
+ {
+  "code": 150,
+  "name": "Lang7",
+  "cat": "basic",
+  "label": "Lang7",
+  "hex": "0x0096"
+ },
+ {
+  "code": 151,
+  "name": "Lang8",
+  "cat": "basic",
+  "label": "Lang8",
+  "hex": "0x0097"
+ },
+ {
+  "code": 152,
+  "name": "Lang9",
+  "cat": "basic",
+  "label": "Lang9",
+  "hex": "0x0098"
+ },
+ {
+  "code": 224,
+  "name": "L-Ctrl",
+  "cat": "basic",
+  "label": "L-Ctrl",
+  "hex": "0x00E0"
+ },
+ {
+  "code": 225,
+  "name": "L-Shift",
+  "cat": "basic",
+  "label": "L-Shift",
+  "hex": "0x00E1"
+ },
+ {
+  "code": 226,
+  "name": "L-Alt",
+  "cat": "basic",
+  "label": "L-Alt",
+  "hex": "0x00E2"
+ },
+ {
+  "code": 227,
+  "name": "L-Gui",
+  "cat": "basic",
+  "label": "L-Gui",
+  "hex": "0x00E3"
+ },
+ {
+  "code": 228,
+  "name": "R-Ctrl",
+  "cat": "basic",
+  "label": "R-Ctrl",
+  "hex": "0x00E4"
+ },
+ {
+  "code": 229,
+  "name": "R-Shift",
+  "cat": "basic",
+  "label": "R-Shift",
+  "hex": "0x00E5"
+ },
+ {
+  "code": 230,
+  "name": "R-Alt",
+  "cat": "basic",
+  "label": "R-Alt",
+  "hex": "0x00E6"
+ },
+ {
+  "code": 231,
+  "name": "R-Gui",
+  "cat": "basic",
+  "label": "R-Gui",
+  "hex": "0x00E7"
+ },
+ {
+  "code": 4434,
+  "name": "MCON",
+  "cat": "system",
+  "label": "MacOS控制台",
+  "hex": "0x1152"
+ },
+ {
+  "code": 4905,
+  "name": "WTMG",
+  "cat": "system",
+  "label": "Windows任务管理器",
+  "hex": "0x1329"
+ },
+ {
+  "code": 6151,
+  "name": "WDSK",
+  "cat": "system",
+  "label": "Windows桌面",
+  "hex": "0x1807"
+ },
+ {
+  "code": 6152,
+  "name": "WFIL",
+  "cat": "system",
+  "label": "Windows文件浏览器",
+  "hex": "0x1808"
+ },
+ {
+  "code": 6165,
+  "name": "WCMD",
+  "cat": "system",
+  "label": "Windows运行",
+  "hex": "0x1815"
+ },
+ {
+  "code": 8303,
+  "name": "Bri+",
+  "cat": "media",
+  "label": "亮度+",
+  "hex": "0x206F"
+ },
+ {
+  "code": 8304,
+  "name": "Bri-",
+  "cat": "media",
+  "label": "亮度-",
+  "hex": "0x2070"
+ },
+ {
+  "code": 8373,
+  "name": "Next",
+  "cat": "media",
+  "label": "下一曲",
+  "hex": "0x20B5"
+ },
+ {
+  "code": 8374,
+  "name": "Prev",
+  "cat": "media",
+  "label": "上一曲",
+  "hex": "0x20B6"
+ },
+ {
+  "code": 8375,
+  "name": "Stop",
+  "cat": "media",
+  "label": "停止播放",
+  "hex": "0x20B7"
+ },
+ {
+  "code": 8397,
+  "name": "Play",
+  "cat": "media",
+  "label": "播放/暂停",
+  "hex": "0x20CD"
+ },
+ {
+  "code": 8418,
+  "name": "Mute",
+  "cat": "media",
+  "label": "静音",
+  "hex": "0x20E2"
+ },
+ {
+  "code": 8425,
+  "name": "Vol+",
+  "cat": "media",
+  "label": "音量+",
+  "hex": "0x20E9"
+ },
+ {
+  "code": 8426,
+  "name": "Vol-",
+  "cat": "media",
+  "label": "音量-",
+  "hex": "0x20EA"
+ },
+ {
+  "code": 8579,
+  "name": "Music",
+  "cat": "media",
+  "label": "音乐",
+  "hex": "0x2183"
+ },
+ {
+  "code": 8586,
+  "name": "Vol-",
+  "cat": "media",
+  "label": "邮件",
+  "hex": "0x218A"
+ },
+ {
+  "code": 8594,
+  "name": "Calc",
+  "cat": "media",
+  "label": "计算器",
+  "hex": "0x2192"
+ },
+ {
+  "code": 8596,
+  "name": "Mute",
+  "cat": "media",
+  "label": "我的电脑",
+  "hex": "0x2194"
+ },
+ {
+  "code": 8739,
+  "name": "Vol+",
+  "cat": "media",
+  "label": "浏览器",
+  "hex": "0x2223"
+ },
+ {
+  "code": 16384,
+  "name": "M-Free",
+  "cat": "mouse",
+  "label": "鼠标释放",
+  "hex": "0x4000"
+ },
+ {
+  "code": 16640,
+  "name": "M-Left",
+  "cat": "mouse",
+  "label": "鼠标左键",
+  "hex": "0x4100"
+ },
+ {
+  "code": 16896,
+  "name": "M-Right",
+  "cat": "mouse",
+  "label": "鼠标右键",
+  "hex": "0x4200"
+ },
+ {
+  "code": 17152,
+  "name": "M-Middle",
+  "cat": "mouse",
+  "label": "鼠标中键",
+  "hex": "0x4300"
+ },
+ {
+  "code": 17408,
+  "name": "M-FWD",
+  "cat": "mouse",
+  "label": "鼠标Forward",
+  "hex": "0x4400"
+ },
+ {
+  "code": 17664,
+  "name": "M-BACK",
+  "cat": "mouse",
+  "label": "鼠标Back",
+  "hex": "0x4500"
+ },
+ {
+  "code": 17920,
+  "name": "M-MLX",
+  "cat": "mouse",
+  "label": "鼠标向左移动",
+  "hex": "0x4600"
+ },
+ {
+  "code": 18176,
+  "name": "M-MRX",
+  "cat": "mouse",
+  "label": "鼠标向右移动",
+  "hex": "0x4700"
+ },
+ {
+  "code": 18432,
+  "name": "M-MUY",
+  "cat": "mouse",
+  "label": "鼠标向上移动",
+  "hex": "0x4800"
+ },
+ {
+  "code": 18688,
+  "name": "M-MDY",
+  "cat": "mouse",
+  "label": "鼠标向下移动",
+  "hex": "0x4900"
+ },
+ {
+  "code": 18945,
+  "name": "M-WHF",
+  "cat": "mouse",
+  "label": "鼠标滚轮向前",
+  "hex": "0x4A01"
+ },
+ {
+  "code": 19201,
+  "name": "M-WHB",
+  "cat": "mouse",
+  "label": "鼠标滚轮向后",
+  "hex": "0x4B01"
+ },
+ {
+  "code": 20993,
+  "name": "Direction UP",
+  "cat": "game",
+  "label": "Direction UP",
+  "hex": "0x5201"
+ },
+ {
+  "code": 20994,
+  "name": "Direction DOWN",
+  "cat": "game",
+  "label": "Direction DOWN",
+  "hex": "0x5202"
+ },
+ {
+  "code": 20996,
+  "name": "Direction LEFT",
+  "cat": "game",
+  "label": "Direction LEFT",
+  "hex": "0x5204"
+ },
+ {
+  "code": 21008,
+  "name": "Start",
+  "cat": "game",
+  "label": "Start",
+  "hex": "0x5210"
+ },
+ {
+  "code": 21024,
+  "name": "Select",
+  "cat": "game",
+  "label": "Select",
+  "hex": "0x5220"
+ },
+ {
+  "code": 21056,
+  "name": "Left Stick PRESS",
+  "cat": "game",
+  "label": "Left Stick PRESS",
+  "hex": "0x5240"
+ },
+ {
+  "code": 21120,
+  "name": "Right Stick PRESS",
+  "cat": "game",
+  "label": "Right Stick PRESS",
+  "hex": "0x5280"
+ },
+ {
+  "code": 21249,
+  "name": "Left Bumper",
+  "cat": "game",
+  "label": "Left Bumper",
+  "hex": "0x5301"
+ },
+ {
+  "code": 21250,
+  "name": "Right Bumper",
+  "cat": "game",
+  "label": "Right Bumper",
+  "hex": "0x5302"
+ },
+ {
+  "code": 21252,
+  "name": "Menu",
+  "cat": "game",
+  "label": "Menu",
+  "hex": "0x5304"
+ },
+ {
+  "code": 21264,
+  "name": "A",
+  "cat": "game",
+  "label": "A",
+  "hex": "0x5310"
+ },
+ {
+  "code": 21280,
+  "name": "B",
+  "cat": "game",
+  "label": "B",
+  "hex": "0x5320"
+ },
+ {
+  "code": 21312,
+  "name": "X",
+  "cat": "game",
+  "label": "X",
+  "hex": "0x5340"
+ },
+ {
+  "code": 21376,
+  "name": "Y",
+  "cat": "game",
+  "label": "Y",
+  "hex": "0x5380"
+ },
+ {
+  "code": 21504,
+  "name": "Left Trigger",
+  "cat": "game",
+  "label": "Left Trigger",
+  "hex": "0x5400"
+ },
+ {
+  "code": 21760,
+  "name": "Right Trigger",
+  "cat": "game",
+  "label": "Right Trigger",
+  "hex": "0x5500"
+ },
+ {
+  "code": 22017,
+  "name": "Left Stick RIGHT",
+  "cat": "game",
+  "label": "Left Stick RIGHT",
+  "hex": "0x5601"
+ },
+ {
+  "code": 22018,
+  "name": "Left Stick LEFT",
+  "cat": "game",
+  "label": "Left Stick LEFT",
+  "hex": "0x5602"
+ },
+ {
+  "code": 22529,
+  "name": "Left Stick UP",
+  "cat": "game",
+  "label": "Left Stick UP",
+  "hex": "0x5801"
+ },
+ {
+  "code": 22530,
+  "name": "Left Stick DOWN",
+  "cat": "game",
+  "label": "Left Stick DOWN",
+  "hex": "0x5802"
+ },
+ {
+  "code": 23041,
+  "name": "Right Stick RIGHT",
+  "cat": "game",
+  "label": "Right Stick RIGHT",
+  "hex": "0x5a01"
+ },
+ {
+  "code": 23042,
+  "name": "Right Stick LEFT",
+  "cat": "game",
+  "label": "Right Stick LEFT",
+  "hex": "0x5a02"
+ },
+ {
+  "code": 23553,
+  "name": "Right Stick UP",
+  "cat": "game",
+  "label": "Right Stick UP",
+  "hex": "0x5c01"
+ },
+ {
+  "code": 23554,
+  "name": "Right Stick DOWN",
+  "cat": "game",
+  "label": "Right Stick DOWN",
+  "hex": "0x5c02"
+ },
+ {
+  "code": 49153,
+  "name": "GP_1",
+  "cat": "game",
+  "label": "GP_1",
+  "hex": "0xC001"
+ },
+ {
+  "code": 49154,
+  "name": "GP_2",
+  "cat": "game",
+  "label": "GP_2",
+  "hex": "0xC002"
+ },
+ {
+  "code": 49156,
+  "name": "GP_3",
+  "cat": "game",
+  "label": "GP_3",
+  "hex": "0xC004"
+ },
+ {
+  "code": 49160,
+  "name": "GP_4",
+  "cat": "game",
+  "label": "GP_4",
+  "hex": "0xC008"
+ },
+ {
+  "code": 49168,
+  "name": "GP_5",
+  "cat": "game",
+  "label": "GP_5",
+  "hex": "0xC010"
+ },
+ {
+  "code": 49184,
+  "name": "GP_6",
+  "cat": "game",
+  "label": "GP_6",
+  "hex": "0xC020"
+ },
+ {
+  "code": 49216,
+  "name": "GP_7",
+  "cat": "game",
+  "label": "GP_7",
+  "hex": "0xC040"
+ },
+ {
+  "code": 49280,
+  "name": "GP_8",
+  "cat": "game",
+  "label": "GP_8",
+  "hex": "0xC080"
+ },
+ {
+  "code": 49409,
+  "name": "GP_9",
+  "cat": "game",
+  "label": "GP_9",
+  "hex": "0xC101"
+ },
+ {
+  "code": 49410,
+  "name": "GP_10",
+  "cat": "game",
+  "label": "GP_10",
+  "hex": "0xC102"
+ },
+ {
+  "code": 49412,
+  "name": "GP_11",
+  "cat": "game",
+  "label": "GP_11",
+  "hex": "0xC104"
+ },
+ {
+  "code": 49416,
+  "name": "GP_12",
+  "cat": "game",
+  "label": "GP_12",
+  "hex": "0xC108"
+ },
+ {
+  "code": 49664,
+  "name": "GP_XL",
+  "cat": "game",
+  "label": "GP_XL",
+  "hex": "0xC200"
+ },
+ {
+  "code": 49665,
+  "name": "GP_XR",
+  "cat": "game",
+  "label": "GP_XR",
+  "hex": "0xC201"
+ },
+ {
+  "code": 50176,
+  "name": "GP_YU",
+  "cat": "game",
+  "label": "GP_YU",
+  "hex": "0xC400"
+ },
+ {
+  "code": 50177,
+  "name": "GP_YD",
+  "cat": "game",
+  "label": "GP_YD",
+  "hex": "0xC401"
+ },
+ {
+  "code": 50688,
+  "name": "GP_ZU",
+  "cat": "game",
+  "label": "GP_ZU",
+  "hex": "0xC600"
+ },
+ {
+  "code": 50689,
+  "name": "GP_ZD",
+  "cat": "game",
+  "label": "GP_ZD",
+  "hex": "0xC601"
+ },
+ {
+  "code": 51200,
+  "name": "GP_ZFR",
+  "cat": "game",
+  "label": "GP_ZFR",
+  "hex": "0xC800"
+ },
+ {
+  "code": 51201,
+  "name": "GP_ZRR",
+  "cat": "game",
+  "label": "GP_ZRR",
+  "hex": "0xC801"
+ },
+ {
+  "code": 51712,
+  "name": "GP_XFR",
+  "cat": "game",
+  "label": "GP_XFR",
+  "hex": "0xCA00"
+ },
+ {
+  "code": 51713,
+  "name": "GP_XRR",
+  "cat": "game",
+  "label": "GP_XRR",
+  "hex": "0xCA01"
+ },
+ {
+  "code": 52224,
+  "name": "GP_YFR",
+  "cat": "game",
+  "label": "GP_YFR",
+  "hex": "0xCC00"
+ },
+ {
+  "code": 52225,
+  "name": "GP_YRR",
+  "cat": "game",
+  "label": "GP_YRR",
+  "hex": "0xCC01"
+ },
+ {
+  "code": 52736,
+  "name": "GP_TH",
+  "cat": "game",
+  "label": "GP_TH",
+  "hex": "0xCE00"
+ },
+ {
+  "code": 52992,
+  "name": "GP_E",
+  "cat": "game",
+  "label": "GP_E",
+  "hex": "0xCF00"
+ },
+ {
+  "code": 52993,
+  "name": "GP_A",
+  "cat": "game",
+  "label": "GP_A",
+  "hex": "0xCF01"
+ },
+ {
+  "code": 52994,
+  "name": "GP_R",
+  "cat": "game",
+  "label": "GP_R",
+  "hex": "0xCF02"
+ },
+ {
+  "code": 52995,
+  "name": "GP_T",
+  "cat": "game",
+  "label": "GP_T",
+  "hex": "0xCF03"
+ },
+ {
+  "code": 54017,
+  "name": "GP_DIR_UP",
+  "cat": "game",
+  "label": "GP_DIR_UP",
+  "hex": "0xD301"
+ },
+ {
+  "code": 54019,
+  "name": "GP_DIR_RIGHT",
+  "cat": "game",
+  "label": "GP_DIR_RIGHT",
+  "hex": "0xD303"
+ },
+ {
+  "code": 54021,
+  "name": "GP_DIR_DOWN",
+  "cat": "game",
+  "label": "GP_DIR_DOWN",
+  "hex": "0xD305"
+ },
+ {
+  "code": 54023,
+  "name": "GP_DIR_LEFT",
+  "cat": "game",
+  "label": "GP_DIR_LEFT",
+  "hex": "0xD307"
+ },
+ {
+  "code": 61696,
+  "name": "Fn0",
+  "cat": "special",
+  "label": "切换主层",
+  "hex": "0xF100"
+ },
+ {
+  "code": 61697,
+  "name": "Fn1",
+  "cat": "special",
+  "label": "切换Fn1层",
+  "hex": "0xF101"
+ },
+ {
+  "code": 61698,
+  "name": "Fn2",
+  "cat": "special",
+  "label": "切换Fn2层",
+  "hex": "0xF102"
+ },
+ {
+  "code": 61699,
+  "name": "Fn3",
+  "cat": "special",
+  "label": "切换Fn3层",
+  "hex": "0xF103"
+ },
+ {
+  "code": 61952,
+  "name": "Reset",
+  "cat": "control",
+  "label": "恢复出厂设置（长按生效）",
+  "hex": "0xF200"
+ },
+ {
+  "code": 61953,
+  "name": "Win",
+  "cat": "control",
+  "label": "切换至Windows布局（长按生效）",
+  "hex": "0xF201"
+ },
+ {
+  "code": 61954,
+  "name": "Mac",
+  "cat": "control",
+  "label": "切换至Mac布局（长按生效）",
+  "hex": "0xF202"
+ },
+ {
+  "code": 61955,
+  "name": "Adj",
+  "cat": "control",
+  "label": "校准磁轴（长按生效）",
+  "hex": "0xF203"
+ },
+ {
+  "code": 61957,
+  "name": "Config1",
+  "cat": "control",
+  "label": "切换配置1",
+  "hex": "0xF205"
+ },
+ {
+  "code": 61958,
+  "name": "Config2",
+  "cat": "control",
+  "label": "切换配置2",
+  "hex": "0xF206"
+ },
+ {
+  "code": 61959,
+  "name": "Config3",
+  "cat": "control",
+  "label": "切换配置3",
+  "hex": "0xF207"
+ },
+ {
+  "code": 61960,
+  "name": "Config4",
+  "cat": "control",
+  "label": "切换配置4",
+  "hex": "0xF208"
+ },
+ {
+  "code": 61961,
+  "name": "LockWin",
+  "cat": "control",
+  "label": "锁Win键",
+  "hex": "0xF209"
+ },
+ {
+  "code": 62208,
+  "name": "Mode",
+  "cat": "lighting",
+  "label": "灯效模式切换",
+  "hex": "0xF300"
+ },
+ {
+  "code": 62209,
+  "name": "Color",
+  "cat": "lighting",
+  "label": "灯效颜色切换",
+  "hex": "0xF301"
+ },
+ {
+  "code": 62210,
+  "name": "Bri+",
+  "cat": "lighting",
+  "label": "灯效亮度+",
+  "hex": "0xF302"
+ },
+ {
+  "code": 62211,
+  "name": "Bri-",
+  "cat": "lighting",
+  "label": "灯效亮度-",
+  "hex": "0xF303"
+ },
+ {
+  "code": 62212,
+  "name": "Spd+",
+  "cat": "lighting",
+  "label": "灯效速度+",
+  "hex": "0xF304"
+ },
+ {
+  "code": 62213,
+  "name": "Spd-",
+  "cat": "lighting",
+  "label": "灯效速度-",
+  "hex": "0xF305"
+ },
+ {
+  "code": 62214,
+  "name": "Prev",
+  "cat": "lighting",
+  "label": "灯效上一个模式",
+  "hex": "0xF306"
+ },
+ {
+  "code": 62215,
+  "name": "OnOff",
+  "cat": "lighting",
+  "label": "开关灯光",
+  "hex": "0xF307"
+ },
+ {
+  "code": 62216,
+  "name": "Dir",
+  "cat": "lighting",
+  "label": "灯效方向",
+  "hex": "0xF308"
+ },
+ {
+  "code": 62224,
+  "name": "D1_Mode",
+  "cat": "lighting",
+  "label": "装饰灯-灯效模式切换",
+  "hex": "0xF310"
+ },
+ {
+  "code": 62225,
+  "name": "D1_Color",
+  "cat": "lighting",
+  "label": "装饰灯-灯效颜色切换",
+  "hex": "0xF311"
+ },
+ {
+  "code": 62226,
+  "name": "D1_Bri+",
+  "cat": "lighting",
+  "label": "装饰灯-灯效亮度+",
+  "hex": "0xF312"
+ },
+ {
+  "code": 62227,
+  "name": "D1_Bri-",
+  "cat": "lighting",
+  "label": "装饰灯-灯效亮度-",
+  "hex": "0xF313"
+ },
+ {
+  "code": 62228,
+  "name": "D1_Spd+",
+  "cat": "lighting",
+  "label": "装饰灯-灯效速度+",
+  "hex": "0xF314"
+ },
+ {
+  "code": 62229,
+  "name": "D1_Spd-",
+  "cat": "lighting",
+  "label": "装饰灯-灯效速度-",
+  "hex": "0xF315"
+ },
+ {
+  "code": 62230,
+  "name": "D1_Prev",
+  "cat": "lighting",
+  "label": "装饰灯-灯效上一个模式",
+  "hex": "0xF316"
+ },
+ {
+  "code": 62231,
+  "name": "D1_OnOff",
+  "cat": "lighting",
+  "label": "装饰灯-开关灯光",
+  "hex": "0xF317"
+ },
+ {
+  "code": 62232,
+  "name": "D1_Dir",
+  "cat": "lighting",
+  "label": "装饰灯-灯效方向",
+  "hex": "0xF318"
+ },
+ {
+  "code": 62240,
+  "name": "D2_Mode",
+  "cat": "lighting",
+  "label": "装饰灯2-灯效模式切换",
+  "hex": "0xF320"
+ },
+ {
+  "code": 62241,
+  "name": "D2_Color",
+  "cat": "lighting",
+  "label": "装饰灯2-灯效颜色切换",
+  "hex": "0xF321"
+ },
+ {
+  "code": 62242,
+  "name": "D2_Bri+",
+  "cat": "lighting",
+  "label": "装饰灯2-灯效亮度+",
+  "hex": "0xF322"
+ },
+ {
+  "code": 62243,
+  "name": "D2_Bri-",
+  "cat": "lighting",
+  "label": "装饰灯2-灯效亮度-",
+  "hex": "0xF323"
+ },
+ {
+  "code": 62244,
+  "name": "D2_Spd+",
+  "cat": "lighting",
+  "label": "装饰灯2-灯效速度+",
+  "hex": "0xF324"
+ },
+ {
+  "code": 62245,
+  "name": "D2_Spd-",
+  "cat": "lighting",
+  "label": "装饰灯2-灯效速度-",
+  "hex": "0xF325"
+ },
+ {
+  "code": 62246,
+  "name": "D2_Prev",
+  "cat": "lighting",
+  "label": "装饰灯2-灯效上一个模式",
+  "hex": "0xF326"
+ },
+ {
+  "code": 62247,
+  "name": "D2_OnOff",
+  "cat": "lighting",
+  "label": "装饰灯2-开关灯光",
+  "hex": "0xF327"
+ },
+ {
+  "code": 62248,
+  "name": "D2_Dir",
+  "cat": "lighting",
+  "label": "装饰灯2-灯效方向",
+  "hex": "0xF328"
+ },
+ {
+  "code": 62256,
+  "name": "D3_Mode",
+  "cat": "lighting",
+  "label": "装饰灯3-灯效模式切换",
+  "hex": "0xF330"
+ },
+ {
+  "code": 62257,
+  "name": "D3_Color",
+  "cat": "lighting",
+  "label": "装饰灯3-灯效颜色切换",
+  "hex": "0xF331"
+ },
+ {
+  "code": 62258,
+  "name": "D3_Bri+",
+  "cat": "lighting",
+  "label": "装饰灯3-灯效亮度+",
+  "hex": "0xF332"
+ },
+ {
+  "code": 62259,
+  "name": "D3_Bri-",
+  "cat": "lighting",
+  "label": "装饰灯3-灯效亮度-",
+  "hex": "0xF333"
+ },
+ {
+  "code": 62260,
+  "name": "D3_Spd+",
+  "cat": "lighting",
+  "label": "装饰灯3-灯效速度+",
+  "hex": "0xF334"
+ },
+ {
+  "code": 62261,
+  "name": "D3_Spd-",
+  "cat": "lighting",
+  "label": "装饰灯3-灯效速度-",
+  "hex": "0xF335"
+ },
+ {
+  "code": 62262,
+  "name": "D3_Prev",
+  "cat": "lighting",
+  "label": "装饰灯3-灯效上一个模式",
+  "hex": "0xF336"
+ },
+ {
+  "code": 62263,
+  "name": "D3_OnOff",
+  "cat": "lighting",
+  "label": "装饰灯3-开关灯光",
+  "hex": "0xF337"
+ },
+ {
+  "code": 62264,
+  "name": "D3_Dir",
+  "cat": "lighting",
+  "label": "装饰灯3-灯效方向",
+  "hex": "0xF338"
+ },
+ {
+  "code": 62465,
+  "name": "USB",
+  "cat": "trimode",
+  "label": "切换至USB模式",
+  "hex": "0xF401"
+ },
+ {
+  "code": 62466,
+  "name": "24G",
+  "cat": "trimode",
+  "label": "切换至2.4G模式（短按切换，长按配对）",
+  "hex": "0xF402"
+ },
+ {
+  "code": 62467,
+  "name": "BLE1",
+  "cat": "trimode",
+  "label": "切换至蓝牙1模式（短按切换，长按配对）",
+  "hex": "0xF403"
+ },
+ {
+  "code": 62468,
+  "name": "BLE2",
+  "cat": "trimode",
+  "label": "切换至蓝牙2模式（短按切换，长按配对）",
+  "hex": "0xF404"
+ },
+ {
+  "code": 62469,
+  "name": "BLE3",
+  "cat": "trimode",
+  "label": "切换至蓝牙3模式（短按切换，长按配对）",
+  "hex": "0xF405"
+ },
+ {
+  "code": 62470,
+  "name": "Reset",
+  "cat": "trimode",
+  "label": "清除配对数据",
+  "hex": "0xF406"
+ },
+ {
+  "code": 62471,
+  "name": "Bat",
+  "cat": "trimode",
+  "label": "查询电量",
+  "hex": "0xF407"
+ },
+ {
+  "code": 62720,
+  "name": "M0",
+  "cat": "macro",
+  "label": "M0",
+  "hex": "0xF500"
+ },
+ {
+  "code": 62721,
+  "name": "M1",
+  "cat": "macro",
+  "label": "M1",
+  "hex": "0xF501"
+ },
+ {
+  "code": 62722,
+  "name": "M2",
+  "cat": "macro",
+  "label": "M2",
+  "hex": "0xF502"
+ },
+ {
+  "code": 62723,
+  "name": "M3",
+  "cat": "macro",
+  "label": "M3",
+  "hex": "0xF503"
+ },
+ {
+  "code": 62724,
+  "name": "M4",
+  "cat": "macro",
+  "label": "M4",
+  "hex": "0xF504"
+ },
+ {
+  "code": 62725,
+  "name": "M5",
+  "cat": "macro",
+  "label": "M5",
+  "hex": "0xF505"
+ },
+ {
+  "code": 62726,
+  "name": "M6",
+  "cat": "macro",
+  "label": "M6",
+  "hex": "0xF506"
+ },
+ {
+  "code": 62727,
+  "name": "M7",
+  "cat": "macro",
+  "label": "M7",
+  "hex": "0xF507"
+ },
+ {
+  "code": 62728,
+  "name": "M8",
+  "cat": "macro",
+  "label": "M8",
+  "hex": "0xF508"
+ },
+ {
+  "code": 62729,
+  "name": "M9",
+  "cat": "macro",
+  "label": "M9",
+  "hex": "0xF509"
+ },
+ {
+  "code": 62730,
+  "name": "M10",
+  "cat": "macro",
+  "label": "M10",
+  "hex": "0xF50A"
+ },
+ {
+  "code": 62731,
+  "name": "M11",
+  "cat": "macro",
+  "label": "M11",
+  "hex": "0xF50B"
+ },
+ {
+  "code": 62732,
+  "name": "M12",
+  "cat": "macro",
+  "label": "M12",
+  "hex": "0xF50C"
+ },
+ {
+  "code": 62733,
+  "name": "M13",
+  "cat": "macro",
+  "label": "M13",
+  "hex": "0xF50D"
+ },
+ {
+  "code": 62734,
+  "name": "M14",
+  "cat": "macro",
+  "label": "M14",
+  "hex": "0xF50E"
+ },
+ {
+  "code": 62735,
+  "name": "M15",
+  "cat": "macro",
+  "label": "M15",
+  "hex": "0xF50F"
+ }
+]

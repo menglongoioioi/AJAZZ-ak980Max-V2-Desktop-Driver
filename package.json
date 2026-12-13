@@ -1,0 +1,17 @@
+{
+  "name": "ajazz-ak980max-v2-driver",
+  "productName": "黑爵 AK980 MAX V2 驱动",
+  "version": "1.0.0",
+  "description": "黑爵 AK980 MAX V2 键盘本地配置客户端（免浏览器）",
+  "main": "electron/main.js",
+  "author": "Local Driver Project",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "verify": "node tools/verify-protocol.js"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}

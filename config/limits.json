@@ -1,0 +1,27 @@
+{
+  "$comment": "参数范围与枚举。数值取自官方网页驱动的滑杆与枚举定义，用于界面约束与校验。",
+  "lighting": {
+    "brightness": { "min": 0, "max": 100, "step": 1, "unit": "%" },
+    "speed": { "min": 0, "max": 100, "step": 1, "unit": "%" },
+    "color": { "min": 0, "max": 255 },
+    "paletteSize": 8
+  },
+  "advancedKey": {
+    "dksKeyCount": 4,
+    "mptKeyCount": 3,
+    "mptDelayMax": 1000,
+    "triggerTravel": { "min": 0.001, "max": 3.4, "unit": "mm" },
+    "macrotDelayMax": 32767,
+    "keycodeMax": 65535
+  },
+  "sleepTime": { "min": 0, "max": 1800, "step": 60, "unit": "s" },
+  "configName": { "maxBytes": 32 },
+  "reportRate": {
+    "8000Hz": 0, "4000Hz": 1, "2000Hz": 2, "1000Hz": 3,
+    "500Hz": 4, "250Hz": 5, "125Hz": 6
+  },
+  "scope": {
+    "All": 0, "Calibration": 1, "Performance": 2, "Lighting": 3,
+    "Layout": 4, "HigherKey": 5, "Macro": 6, "Axis": 7
+  }
+}

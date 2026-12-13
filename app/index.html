@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'" />
+  <title>黑爵 AK980 MAX V2</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- 标题栏 -->
+  <header class="titlebar">
+    <div class="titlebar__brand">
+      <span class="mark"><img src="assets/logo.png" alt="黑爵 AJAZZ" /></span>
+      <div class="titlebar__titles">
+        <strong>AK980 MAX V2</strong>
+        <span>黑爵 AJAZZ · 配置工具</span>
+      </div>
+    </div>
+
+    <div class="titlebar__status" id="titleStatus">
+      <span class="dot dot--idle"></span>
+      <span id="titleStatusText">未连接</span>
+    </div>
+
+    <div class="titlebar__actions">
+      <button class="winbtn" id="btnMin" title="最小化" aria-label="最小化">
+        <svg viewBox="0 0 12 12"><path d="M2 6h8" stroke="currentColor" stroke-width="1.2" /></svg>
+      </button>
+      <button class="winbtn" id="btnMax" title="最大化" aria-label="最大化">
+        <svg viewBox="0 0 12 12"><rect x="2.4" y="2.4" width="7.2" height="7.2" rx="1.2" fill="none"
+            stroke="currentColor" stroke-width="1.2" /></svg>
+      </button>
+      <button class="winbtn winbtn--close" id="btnClose" title="关闭" aria-label="关闭">
+        <svg viewBox="0 0 12 12"><path d="M3 3l6 6M9 3l-6 6" stroke="currentColor" stroke-width="1.2" /></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="shell">
+    <!-- 左侧导轨 -->
+    <nav class="rail">
+      <button class="rail__item" data-view="overview" title="概览">
+        <svg viewBox="0 0 24 24" fill="none">
+          <rect x="3.5" y="3.5" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.5" />
+          <rect x="13.5" y="3.5" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.5" />
+          <rect x="3.5" y="13.5" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.5" />
+          <rect x="13.5" y="13.5" width="7" height="7" rx="2" stroke="currentColor" stroke-width="1.5" />
+        </svg>
+        <span>概览</span>
+      </button>
+      <button class="rail__item" data-view="lighting" title="灯效">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M12 3.5v2.2M12 18.3v2.2M4.9 12H3M21 12h-1.9M6.6 6.6 5.3 5.3M18.7 18.7l-1.3-1.3M17.4 6.6l1.3-1.3M5.3 18.7l1.3-1.3"
+            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.5" />
+        </svg>
+        <span>灯效</span>
+      </button>
+      <button class="rail__item" data-view="keys" title="按键">
+        <svg viewBox="0 0 24 24" fill="none">
+          <rect x="2.5" y="6" width="19" height="12" rx="2.5" stroke="currentColor" stroke-width="1.5" />
+          <path d="M6 9.5h.01M9.4 9.5h.01M12.8 9.5h.01M16.2 9.5h.01M19 9.5h.01M7.5 14.5h9"
+            stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span>按键</span>
+      </button>
+      <button class="rail__item hidden" data-view="performance" id="navPerf" title="性能">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M3 12h3.5l2-4.5 3.5 9 2.5-6 1.8 3H21" stroke="currentColor" stroke-width="1.6"
+            stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span>性能</span>
+      </button>
+      <button class="rail__item" data-view="settings" title="设置">
+        <svg viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.5" />
+          <path d="M12 2.8v2.4M12 18.8v2.4M4.5 7.5l2 1.2M17.5 15.3l2 1.2M4.5 16.5l2-1.2M17.5 8.7l2-1.2"
+            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+        <span>设置</span>
+      </button>
+      <button class="rail__item" data-view="logs" title="日志">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+        <span>日志</span>
+      </button>
+      <button class="rail__item" data-view="about" title="关于">
+        <svg viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.5" />
+          <path d="M12 11v5.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+          <circle cx="12" cy="8.2" r=".95" fill="currentColor" />
+        </svg>
+        <span>关于</span>
+      </button>
+
+      <div class="rail__foot">
+        <span class="dot dot--idle" id="sideStatus"></span>
+        <button class="rail__link" id="btnReconnect" title="重新连接">重连</button>
+      </div>
+    </nav>
+
+    <!-- 内容区 -->
+    <main class="content" id="content">
+
+      <!-- ============ 概览 ============ -->
+      <section class="view" data-view="overview">
+
+        <div class="connect" id="connectPanel">
+          <div class="connect__art" id="connectArt"></div>
+          <h1>连接键盘</h1>
+          <p>用 USB 线连接 AK980 MAX V2 后点击下方按钮。授权一次即可长期记住，之后启动客户端会自动连接。</p>
+          <div class="connect__actions">
+            <button class="btn btn--primary" id="btnConnect">连接设备</button>
+            <button class="btn btn--quiet" id="btnDemo">演示模式</button>
+          </div>
+          <p class="connect__hint" id="connectHint">
+            识别依据 VID 0x1CA6 · 支持 AK980 MAX V2 及同厂磁轴机型
+          </p>
+        </div>
+
+        <div class="hidden" id="devicePanel">
+          <div class="hero">
+            <div class="hero__visual" id="heroKeyboard"></div>
+            <div class="hero__side">
+              <div class="hero__name">
+                <h1 id="deviceName">AK980 MAX V2</h1>
+                <div class="chips" id="deviceChips"></div>
+              </div>
+              <div class="hero__actions">
+                <div class="shell-color" id="shellColorGroup" title="仅影响示意图配色">
+                  <span>外观</span>
+                  <button data-shell="dark">深色</button>
+                  <button data-shell="light">白色</button>
+                </div>
+                <button class="btn btn--quiet btn--sm" id="btnRefresh">重新读取</button>
+                <button class="btn btn--primary btn--sm" id="btnSaveAll">保存到键盘</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats" id="infoGrid"></div>
+
+          <div class="card">
+            <div class="card__head"><h3>常用</h3></div>
+            <div class="card__body">
+              <div class="quick">
+                <button class="quick__item" data-goto="lighting"><b>灯效</b><span>模式、亮度、颜色</span></button>
+                <button class="quick__item" data-goto="keys"><b>按键</b><span>改键与恢复默认</span></button>
+                <button class="quick__item" data-goto="settings"><b>设置</b><span>回报率、配置、休眠</span></button>
+                <button class="quick__item" id="quickBlackout"><b>关闭灯光</b><span>立即熄灭全部背光</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__head"><h3>设备能力</h3><span class="hint">按设备上报的位标志显示</span></div>
+            <div class="card__body">
+              <div class="caps" id="capList"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 灯效 ============ -->
+      <section class="view" data-view="lighting">
+        <div class="page-head">
+          <div>
+            <h2>灯效</h2>
+            <p>调整即时下发到键盘。写入板载存储请点击「保存到键盘」。</p>
+          </div>
+          <div class="page-head__actions">
+            <button class="btn btn--quiet btn--sm" id="btnLightOff">关闭灯光</button>
+            <button class="btn btn--quiet btn--sm" id="btnLightOn">开启灯光</button>
+          </div>
+        </div>
+
+        <div class="tabs" id="areaTabs"></div>
+
+        <div class="lightsum">
+          <span class="lightsum__k">模式</span><b id="modeHint">—</b>
+          <span class="dotsep"></span>
+          <span class="lightsum__k">颜色</span><span id="previewColor">—</span>
+          <span class="lightsum__spacer"></span>
+          <span class="lightsum__k" id="lightStateHint"></span>
+        </div>
+
+        <div class="lighting">
+          <div class="lighting__controls">
+            <div class="card">
+              <div class="card__head"><h3>模式</h3></div>
+              <div class="card__body">
+                <div class="modes" id="modeGrid"></div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card__head"><h3>亮度与速度</h3></div>
+              <div class="card__body">
+                <div class="field">
+                  <div class="field__row">
+                    <label for="lightBrightness">亮度</label>
+                    <div class="num"><input type="number" id="lightBrightnessNum" min="0" max="100" step="1" /><span>%</span></div>
+                  </div>
+                  <input type="range" id="lightBrightness" min="0" max="100" step="1" />
+                </div>
+                <div class="field">
+                  <div class="field__row">
+                    <label for="lightSpeed">速度</label>
+                    <div class="num"><input type="number" id="lightSpeedNum" min="0" max="100" step="1" /><span>%</span></div>
+                  </div>
+                  <input type="range" id="lightSpeed" min="0" max="100" step="1" />
+                </div>
+                <div class="switchline">
+                  <span>灯光开关</span>
+                  <label class="switch"><input type="checkbox" id="lightOpen" /><i></i></label>
+                </div>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="card__head"><h3>颜色</h3><span class="hint">8 组，可在键盘上循环</span></div>
+              <div class="card__body">
+                <div class="swatches" id="swatches"></div>
+                <div class="coloredit">
+                  <input type="color" id="colorPicker" />
+                  <div class="coloredit__nums">
+                    <label>R<input type="number" id="rgbR" min="0" max="255" /></label>
+                    <label>G<input type="number" id="rgbG" min="0" max="255" /></label>
+                    <label>B<input type="number" id="rgbB" min="0" max="255" /></label>
+                  </div>
+                  <input type="text" id="colorHex" class="hex" maxlength="7" placeholder="#RRGGBB" />
+                </div>
+                <p class="note">颜色值保存在本机并写入键盘。键盘不提供调色板回读，官方网页同样不回读。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 按键 ============ -->
+      <section class="view" data-view="keys">
+        <div class="page-head">
+          <div>
+            <h2>按键</h2>
+            <p>点击键盘上的按键选择新功能，写入后立即生效。</p>
+          </div>
+          <div class="page-head__actions">
+            <label class="inline-select">
+              层
+              <select id="layerSelect">
+                <option value="0">主层</option>
+                <option value="1">Fn1</option>
+                <option value="2">Fn2</option>
+                <option value="3">Fn3</option>
+              </select>
+            </label>
+            <button class="btn btn--quiet btn--sm" id="btnRestoreLayout">恢复本层默认</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__body card__body--board">
+            <div class="board" id="keyboard">
+              <div class="empty">尚未读取按键布局</div>
+            </div>
+            <p class="note">蓝色描边表示已修改但尚未保存的按键。</p>
+          </div>
+        </div>
+
+        <div class="card hidden" id="keyEditorCard">
+          <div class="card__head">
+            <h3>修改按键 <span class="mono hint" id="keyEditorPos"></span></h3>
+            <button class="btn btn--quiet btn--sm" id="btnCloseKeyEditor">关闭</button>
+          </div>
+          <div class="card__body">
+            <div class="keyinfo">
+              <span>当前功能</span><b id="keyCurrentName">—</b>
+              <span class="mono hint" id="keyCurrentHex"></span>
+            </div>
+            <div class="tabs tabs--sm" id="keyCatTabs"></div>
+            <input type="search" class="search" id="keySearch" placeholder="搜索按键，例如 A、F5、音量" />
+            <div class="keylist" id="keyList"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 性能 ============ -->
+      <section class="view" data-view="performance">
+        <div class="page-head">
+          <div>
+            <h2>性能</h2>
+            <p>磁轴触发参数，逐键生效。修改后建议保存到键盘。</p>
+          </div>
+          <div class="page-head__actions">
+            <button class="btn btn--quiet btn--sm" id="btnPerfRead">读取</button>
+            <button class="btn btn--primary btn--sm" id="btnPerfApply">应用</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__head">
+            <h3>选择按键</h3>
+            <span class="hint" id="perfSelected">未选择</span>
+          </div>
+          <div class="card__body card__body--board">
+            <div class="board board--perf" id="perfKeyboard"></div>
+            <p class="note">点击键盘上的任意按键，下方即显示该键的触发参数。</p>
+          </div>
+        </div>
+
+        <div class="grid grid--2" style="margin-top:14px">
+          <div class="card">
+            <div class="card__head"><h3>触发</h3><span class="hint" id="perfAxisInfo">—</span></div>
+            <div class="card__body">
+              <div class="field">
+                <div class="field__row"><label>模式</label></div>
+                <div class="seg" id="perfMode">
+                  <button data-mode="0">标准</button>
+                  <button data-mode="1">RT</button>
+                  <button data-mode="2">连续 RT</button>
+                </div>
+              </div>
+              <div class="field">
+                <div class="field__row">
+                  <label>触发行程</label>
+                  <div class="num"><input type="number" id="perfTriggerNum" min="0.05" max="3.4" step="0.01" /><span>mm</span></div>
+                </div>
+                <input type="range" id="perfTrigger" min="0.05" max="3.4" step="0.01" />
+              </div>
+              <div class="field">
+                <div class="field__row">
+                  <label>抬起复位</label>
+                  <div class="num"><input type="number" id="perfReleaseNum" min="0.05" max="3.4" step="0.01" /><span>mm</span></div>
+                </div>
+                <input type="range" id="perfRelease" min="0.05" max="3.4" step="0.01" />
+              </div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__head"><h3>RT 与死区</h3></div>
+            <div class="card__body">
+              <div class="field">
+                <div class="field__row">
+                  <label>RT 按下</label>
+                  <div class="num"><input type="number" id="perfRtPressNum" min="0.01" max="2" step="0.01" /><span>mm</span></div>
+                </div>
+                <input type="range" id="perfRtPress" min="0.01" max="2" step="0.01" />
+              </div>
+              <div class="field">
+                <div class="field__row">
+                  <label>RT 抬起</label>
+                  <div class="num"><input type="number" id="perfRtReleaseNum" min="0.01" max="2" step="0.01" /><span>mm</span></div>
+                </div>
+                <input type="range" id="perfRtRelease" min="0.01" max="2" step="0.01" />
+              </div>
+              <div class="field">
+                <div class="field__row">
+                  <label>按下死区</label>
+                  <div class="num"><input type="number" id="perfDeadPressNum" min="0" max="1" step="0.01" /><span>mm</span></div>
+                </div>
+                <input type="range" id="perfDeadPress" min="0" max="1" step="0.01" />
+              </div>
+              <div class="field">
+                <div class="field__row">
+                  <label>抬起死区</label>
+                  <div class="num"><input type="number" id="perfDeadReleaseNum" min="0" max="1" step="0.01" /><span>mm</span></div>
+                </div>
+                <input type="range" id="perfDeadRelease" min="0" max="1" step="0.01" />
+              </div>
+            </div>
+          </div>
+
+          <div class="card card--full">
+            <div class="card__head"><h3>校准</h3><span class="hint" id="perfCalibState">—</span></div>
+            <div class="card__body">
+              <p class="note">更换轴体或出现行程漂移时执行校准。校准期间请勿按键，完成后点击「结束校准」。</p>
+              <div class="row" style="margin-top:14px">
+                <button class="btn btn--quiet btn--sm" id="btnCalibStart">开始校准</button>
+                <button class="btn btn--quiet btn--sm" id="btnCalibStop">结束校准</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 设置 ============ -->
+      <section class="view" data-view="settings">
+        <div class="page-head">
+          <div>
+            <h2>设置</h2>
+            <p>修改后需保存到键盘，否则断电后可能丢失。</p>
+          </div>
+          <div class="page-head__actions">
+            <button class="btn btn--quiet btn--sm" id="btnExport">导出</button>
+            <button class="btn btn--quiet btn--sm" id="btnImport">导入</button>
+            <button class="btn btn--primary btn--sm" id="btnSaveSettings">保存到键盘</button>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <div class="card__head"><h3>回报率</h3></div>
+            <div class="card__body">
+              <div class="seg seg--wrap" id="rateGroup"></div>
+              <p class="note">USB 模式下键盘向主机上报数据的频率，档位由键盘实际支持范围决定。</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__head"><h3>系统布局</h3></div>
+            <div class="card__body">
+              <div class="seg" id="systemGroup">
+                <button data-sys="WIN">Windows</button>
+                <button data-sys="MAC">macOS</button>
+              </div>
+              <p class="note">切换 Win 键与 Alt 键的位置，适配 macOS 键位习惯。</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__head"><h3>配置文件</h3><span class="hint">板载 4 组</span></div>
+            <div class="card__body">
+              <div class="configs" id="configList"></div>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__head"><h3>休眠</h3></div>
+            <div class="card__body">
+              <div class="field">
+                <div class="field__row">
+                  <label>无操作后关闭背光</label>
+                  <span class="mono" id="sleepValue">—</span>
+                </div>
+                <input type="range" id="sleepRange" min="0" max="30" step="1" />
+              </div>
+              <p class="note">设为 0 表示不自动休眠。</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__head"><h3>保存参数</h3></div>
+            <div class="card__body">
+              <div class="row">
+                <select id="saveScope" class="select">
+                  <option value="All">全部参数</option>
+                  <option value="Lighting">仅灯效</option>
+                  <option value="Layout">仅按键</option>
+                  <option value="Performance">仅性能</option>
+                  <option value="Macro">仅宏</option>
+                  <option value="HigherKey">仅高级按键</option>
+                </select>
+                <button class="btn btn--primary btn--sm" id="btnSaveParam">保存</button>
+              </div>
+              <p class="note">写入键盘板载存储，换电脑后依旧保留。</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card__head"><h3>恢复出厂</h3></div>
+            <div class="card__body">
+              <div class="row">
+                <select id="resetScope" class="select">
+                  <option value="All">全部</option>
+                  <option value="Lighting">仅灯效</option>
+                  <option value="Layout">仅按键</option>
+                  <option value="Macro">仅宏</option>
+                  <option value="Performance">仅性能</option>
+                </select>
+                <button class="btn btn--danger btn--sm" id="btnReset">恢复出厂</button>
+              </div>
+              <p class="note">清除自定义设置，不可撤销。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ 日志 ============ -->
+      <section class="view" data-view="logs">
+        <div class="page-head">
+          <div>
+            <h2>日志</h2>
+            <p>记录每一条 HID 报文，便于排查连接与协议问题。</p>
+          </div>
+          <div class="page-head__actions">
+            <button class="btn btn--quiet btn--sm" id="btnCopyLog">复制</button>
+            <button class="btn btn--quiet btn--sm" id="btnClearLog">清空</button>
+          </div>
+        </div>
+        <div class="log" id="logView"></div>
+      </section>
+
+      <!-- ============ 关于 ============ -->
+      <section class="view" data-view="about">
+        <div class="page-head">
+          <div>
+            <h2>关于</h2>
+            <p>依据官方网页驱动实现的本地客户端，无需浏览器即可配置键盘。</p>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card">
+            <div class="card__head"><h3>版本信息</h3></div>
+            <div class="card__body"><dl class="kv" id="aboutKv"></dl></div>
+          </div>
+          <div class="card">
+            <div class="card__head"><h3>通信</h3></div>
+            <div class="card__body">
+              <dl class="kv">
+                <dt>报文长度</dt><dd>64 字节</dd>
+                <dt>reportId</dt><dd>0</dd>
+                <dt>usagePage</dt><dd>0xFFB0</dd>
+                <dt>包体结构</dt><dd>[类别, 子命令, 负载…]</dd>
+                <dt>字节序</dt><dd>小端</dd>
+              </dl>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card__head"><h3>功能范围</h3></div>
+          <div class="card__body">
+            <ul class="limits">
+              <li><b>已实现</b>设备信息、灯效、按键映射、磁轴触发与校准、回报率、系统布局、4 组配置、
+                休眠、保存、恢复出厂、配置导入导出、报文日志。</li>
+              <li><b>未实现</b>固件在线升级（依赖厂商签名包与升级时序）、账号与云端配置同步，
+                请仍使用官方网页升级固件。</li>
+              <li><b>不支持</b>屏幕与 GIF 上传、语音与触感功能——本机型能力位未包含。</li>
+              <li><b>降级处理</b>高级按键（DKS / MT / TGL / SOCD / TURBO）与宏编辑器未提供图形界面，
+                协议层保留读写接口。</li>
+              <li><b>已知差异</b>调色板无法从键盘回读，8 组颜色以本机记录为准；灯效方向沿用设备原值。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- 底部状态栏 -->
+  <footer class="statusbar">
+    <span class="dot dot--idle" id="statusDot"></span>
+    <span id="statusText">就绪</span>
+    <div class="statusbar__spacer"></div>
+    <div class="progress hidden" id="progressWrap">
+      <div class="progress__bar"><i id="progressBar"></i></div>
+      <span id="progressText"></span>
+    </div>
+  </footer>
+
+  <div class="toasts" id="toasts"></div>
+
+  <div class="modal hidden" id="modal">
+    <div class="modal__box">
+      <h3 id="modalTitle">确认</h3>
+      <p id="modalText"></p>
+      <div class="modal__actions">
+        <button class="btn btn--quiet" id="modalCancel">取消</button>
+        <button class="btn btn--primary" id="modalOk">确定</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/protocol.js"></script>
+  <script src="js/transport.js"></script>
+  <script src="js/device.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+
+</html>

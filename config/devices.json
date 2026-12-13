@@ -1,0 +1,419 @@
+{
+  "$comment": "设备识别表。vendorId/productId 为十进制，hx 为十六进制。识别依据 VID/PID，不依赖名称字符串。",
+  "default": "AK980MAX_V2",
+  "acceptVendorAny": true,
+  "devices": [
+    {
+      "key": "AK980MAX_V2",
+      "model": "AK980 MAX V2",
+      "officialModel": "AK980 MAX",
+      "projectCode": "C084P028",
+      "vendorId": 7334,
+      "productId": 21532,
+      "hx": {
+        "vendorId": "0x1CA6",
+        "productId": "0x541C"
+      },
+      "usagePage": 65456,
+      "usage": 1,
+      "reportId": 0,
+      "reportSize": 64,
+      "layout": {
+        "rows": 6,
+        "cols": 21
+      },
+      "profile": "mechanical"
+    },
+    {
+      "key": "AK980MAX_V2_5405",
+      "model": "AK980 MAX V2",
+      "officialModel": "9013（兵王轴）",
+      "projectCode": "C084P005",
+      "vendorId": 7334,
+      "productId": 21509,
+      "hx": {
+        "vendorId": "0x1CA6",
+        "productId": "0x5405"
+      },
+      "usagePage": 65456,
+      "usage": 1,
+      "reportId": 0,
+      "reportSize": 64,
+      "layout": {
+        "rows": 6,
+        "cols": 21
+      },
+      "profile": "magnetic",
+      "note": "实测机型（磁轴）：界面显示 AK980 MAX V2；官方设备表内该 PID 的名称为 9013（兵王轴）"
+    },
+    {
+      "key": "AJAZZ_GENERIC",
+      "model": "AJAZZ 键盘（未在配置表中）",
+      "officialModel": "AJAZZ Keyboard",
+      "projectCode": "—",
+      "vendorId": 7334,
+      "productId": 0,
+      "hx": {
+        "vendorId": "0x1CA6",
+        "productId": "任意"
+      },
+      "usagePage": 65456,
+      "usage": 1,
+      "reportId": 0,
+      "reportSize": 64,
+      "layout": {
+        "rows": 6,
+        "cols": 21
+      },
+      "profile": "mechanical",
+      "generic": true,
+      "hidden": true
+    }
+  ],
+  "$note": "acceptVendorAny=true 时，任何 VID 0x1CA6 的设备都允许连接；PID 不在表中会以「通用 AJAZZ 设备」方式工作，并在界面提示。",
+  "catalog": [
+    {
+      "pid": 21505,
+      "hex": "0x5401",
+      "projectCode": "C084P001",
+      "model": "SG9072 US版"
+    },
+    {
+      "pid": 21506,
+      "hex": "0x5402",
+      "projectCode": "C084P002",
+      "model": "SG9068 US版"
+    },
+    {
+      "pid": 21507,
+      "hex": "0x5403",
+      "projectCode": "C084P003",
+      "model": "SG9072 UK版"
+    },
+    {
+      "pid": 21508,
+      "hex": "0x5404",
+      "projectCode": "C084P004",
+      "model": "SG9068 UK版"
+    },
+    {
+      "pid": 21509,
+      "hex": "0x5405",
+      "projectCode": "C084P005",
+      "model": "9013（兵王轴）"
+    },
+    {
+      "pid": 21510,
+      "hex": "0x5406",
+      "projectCode": "C084P006",
+      "model": "SG8994"
+    },
+    {
+      "pid": 21511,
+      "hex": "0x5407",
+      "projectCode": "C084P007",
+      "model": "9094 US版"
+    },
+    {
+      "pid": 21512,
+      "hex": "0x5408",
+      "projectCode": "C084P008",
+      "model": "9094 UK版"
+    },
+    {
+      "pid": 21513,
+      "hex": "0x5409",
+      "projectCode": "C084P009",
+      "model": "9094 US版（冰屿轴）"
+    },
+    {
+      "pid": 21514,
+      "hex": "0x540A",
+      "projectCode": "C084P010",
+      "model": "9094 UK版"
+    },
+    {
+      "pid": 21515,
+      "hex": "0x540B",
+      "projectCode": "C084P011",
+      "model": "9013（特殊银耳轴）"
+    },
+    {
+      "pid": 21516,
+      "hex": "0x540C",
+      "projectCode": "C084P012",
+      "model": "9094 US版（银耳轴）"
+    },
+    {
+      "pid": 21517,
+      "hex": "0x540D",
+      "projectCode": "C084P013",
+      "model": "9094 US版（银耳轴）"
+    },
+    {
+      "pid": 21518,
+      "hex": "0x540E",
+      "projectCode": "C084P014",
+      "model": "9094 双灯位"
+    },
+    {
+      "pid": 21519,
+      "hex": "0x540F",
+      "projectCode": "C084P015",
+      "model": "9094 US版（喵喵轴）"
+    },
+    {
+      "pid": 21521,
+      "hex": "0x5411",
+      "projectCode": "C084P017",
+      "model": "9094（麦克风功能）"
+    },
+    {
+      "pid": 21522,
+      "hex": "0x5412",
+      "projectCode": "C084P018",
+      "model": "9094（麦克风功能）"
+    },
+    {
+      "pid": 21524,
+      "hex": "0x5414",
+      "projectCode": "C084P020",
+      "model": "SG9132"
+    },
+    {
+      "pid": 21525,
+      "hex": "0x5415",
+      "projectCode": "C084P021",
+      "model": "AJAZZ SK98"
+    },
+    {
+      "pid": 21529,
+      "hex": "0x5419",
+      "projectCode": "C084P025",
+      "model": "XS103"
+    },
+    {
+      "pid": 21532,
+      "hex": "0x541C",
+      "projectCode": "C084P028",
+      "model": "AK980 MAX"
+    },
+    {
+      "pid": 21533,
+      "hex": "0x541D",
+      "projectCode": "C084P029",
+      "model": "AJAZZ Keyboard"
+    },
+    {
+      "pid": 21534,
+      "hex": "0x541E",
+      "projectCode": "C084P030",
+      "model": "AJAZZ Keyboard"
+    },
+    {
+      "pid": 21535,
+      "hex": "0x541F",
+      "projectCode": "C084P031",
+      "model": "AJAZZ Keyboard"
+    },
+    {
+      "pid": 21536,
+      "hex": "0x5420",
+      "projectCode": "C084P032",
+      "model": "AJAZZ Keyboard"
+    },
+    {
+      "pid": 21537,
+      "hex": "0x5421",
+      "projectCode": "C084P033",
+      "model": "AJAZZ Keyboard"
+    },
+    {
+      "pid": 21538,
+      "hex": "0x5422",
+      "projectCode": "C084P034",
+      "model": "AJAZZ Keyboard"
+    },
+    {
+      "pid": 21539,
+      "hex": "0x5423",
+      "projectCode": "C084P035",
+      "model": "AJAZZ Keyboard"
+    },
+    {
+      "pid": 1537,
+      "hex": "0x601",
+      "projectCode": "C009P001",
+      "model": "SG-9005（旧框架）"
+    },
+    {
+      "pid": 2305,
+      "hex": "0x901",
+      "projectCode": "C009P001",
+      "model": "SG-9005（新框架）"
+    },
+    {
+      "pid": 2306,
+      "hex": "0x902",
+      "projectCode": "C009P002",
+      "model": "NS67"
+    },
+    {
+      "pid": 2307,
+      "hex": "0x903",
+      "projectCode": "C009P003",
+      "model": "DG60"
+    },
+    {
+      "pid": 2308,
+      "hex": "0x904",
+      "projectCode": "C009P004",
+      "model": "NS67 SE"
+    },
+    {
+      "pid": 2309,
+      "hex": "0x905",
+      "projectCode": "C009P005",
+      "model": "ALUX87 MAX"
+    },
+    {
+      "pid": 2310,
+      "hex": "0x906",
+      "projectCode": "C009P006",
+      "model": "ALUX87"
+    },
+    {
+      "pid": 2311,
+      "hex": "0x907",
+      "projectCode": "C009P007",
+      "model": "Zyra 67 MAX"
+    },
+    {
+      "pid": 2312,
+      "hex": "0x908",
+      "projectCode": "C009P008",
+      "model": "Zyra67"
+    },
+    {
+      "pid": 2313,
+      "hex": "0x909",
+      "projectCode": "C009P009",
+      "model": "ALUX60"
+    },
+    {
+      "pid": 2314,
+      "hex": "0x90A",
+      "projectCode": "C009P010",
+      "model": "NS87"
+    },
+    {
+      "pid": 2315,
+      "hex": "0x90B",
+      "projectCode": "C009P011",
+      "model": "AJAZZ 68"
+    },
+    {
+      "pid": 2316,
+      "hex": "0x90C",
+      "projectCode": "C009P012",
+      "model": "ALUX87 MAX"
+    },
+    {
+      "pid": 2317,
+      "hex": "0x90D",
+      "projectCode": "C009P013",
+      "model": "AK680"
+    },
+    {
+      "pid": 2318,
+      "hex": "0x90E",
+      "projectCode": "C009P014",
+      "model": "SG9075"
+    },
+    {
+      "pid": 2319,
+      "hex": "0x90F",
+      "projectCode": "C009P015",
+      "model": "AK029（银耳轴）"
+    },
+    {
+      "pid": 2320,
+      "hex": "0x910",
+      "projectCode": "C009P016",
+      "model": "LH-K201"
+    },
+    {
+      "pid": 2321,
+      "hex": "0x911",
+      "projectCode": "C009P017",
+      "model": "LH-K202"
+    },
+    {
+      "pid": 2322,
+      "hex": "0x912",
+      "projectCode": "C009P018",
+      "model": "SG 9076"
+    },
+    {
+      "pid": 2323,
+      "hex": "0x913",
+      "projectCode": "C009P019",
+      "model": "AK038（冰山轴）"
+    },
+    {
+      "pid": 2324,
+      "hex": "0x914",
+      "projectCode": "C009P020",
+      "model": "SG9038 US版"
+    },
+    {
+      "pid": 2325,
+      "hex": "0x915",
+      "projectCode": "C009P021",
+      "model": "SG9038 UK版"
+    },
+    {
+      "pid": 2326,
+      "hex": "0x916",
+      "projectCode": "C009P022",
+      "model": "AK029（兵王轴）"
+    },
+    {
+      "pid": 2328,
+      "hex": "0x918",
+      "projectCode": "C009P024",
+      "model": "AK029-V2（33键）"
+    },
+    {
+      "pid": 2329,
+      "hex": "0x919",
+      "projectCode": "C009P025",
+      "model": "AK038（银耳轴）"
+    },
+    {
+      "pid": 2330,
+      "hex": "0x91A",
+      "projectCode": "C009P026",
+      "model": "SG9038 US版（银耳轴）"
+    },
+    {
+      "pid": 2331,
+      "hex": "0x91B",
+      "projectCode": "C009P027",
+      "model": "AK980 V3（冰山轴）"
+    },
+    {
+      "pid": 2332,
+      "hex": "0x91C",
+      "projectCode": "C009P028",
+      "model": "AK029-V2（晶域轴）"
+    },
+    {
+      "pid": 2333,
+      "hex": "0x91D",
+      "projectCode": "C009P029",
+      "model": "AK029（雷晶轴）"
+    }
+  ],
+  "$catalogNote": "官方网页驱动 device.js 中的设备白名单（VID 均为 0x1CA6）。用于按实际 PID 显示官方型号与项目码。"
+}
